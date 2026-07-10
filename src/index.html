@@ -1928,6 +1928,94 @@
                             </div>
                         </div>
                     </div>
+
+                    <div class="level-4-card content-card bg-white rounded-xl border border-slate-200 mt-4 overflow-hidden">
+                        <button class="toggle-btn w-full flex items-center justify-between p-4 text-left" data-target="collapse-lib-9">
+                            <div class="flex items-center gap-3">
+                                <span class="prompt-tag px-2 py-0.5 rounded text-xs font-medium">笔记补充</span>
+                                <h4 class="font-semibold text-slate-800">实操漏补提示词（四视图/头像/换装/动作/场景）</h4>
+                            </div>
+                            <svg class="toggle-icon w-5 h-5 text-slate-400 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                            </svg>
+                        </button>
+                        <div id="collapse-lib-9" class="collapse-content">
+                            <div class="px-4 pb-4 pt-0">
+                                <div class="grid md:grid-cols-2 gap-3">
+                                    <div class="prompt-card rounded-lg p-3">
+                                        <div class="flex items-center justify-between mb-2">
+                                            <span class="text-xs font-medium text-gray-900">四视图生成</span>
+                                            <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                        </div>
+                                        <p class="text-xs text-gray-900">（3D角色）（平面四视图）根据图1的角色生成4视图，分别是正面、侧面45°、正侧面、背面；要求与图2轮廓剪影一致，特别是正侧面，头不能扁，参考图2的角度。纯白色背景。可将各角度单独切出用于线稿控图。</p>
+                                    </div>
+                                    <div class="prompt-card rounded-lg p-3">
+                                        <div class="flex items-center justify-between mb-2">
+                                            <span class="text-xs font-medium text-gray-900">头部提取/去头发</span>
+                                            <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                        </div>
+                                        <p class="text-xs text-gray-900">去掉身体，单独提取头部，纯白背景，头部居中到画面中央；保证构图不变，去掉头发，保留材质细节。需要去头发时：去掉头发，纯白背景，保持头部比例、皮肤材质和光影一致。</p>
+                                    </div>
+                                    <div class="prompt-card rounded-lg p-3">
+                                        <div class="flex items-center justify-between mb-2">
+                                            <span class="text-xs font-medium text-gray-900">发型迁移</span>
+                                            <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                        </div>
+                                        <p class="text-xs text-gray-900">（素体头部）（发型参考图）把图2的发型迁移到图1的角色上，构图不变，不要生成嘴巴，要保证与图1角色风格一致。纯白色背景。</p>
+                                    </div>
+                                    <div class="prompt-card rounded-lg p-3">
+                                        <div class="flex items-center justify-between mb-2">
+                                            <span class="text-xs font-medium text-gray-900">帽子迁移</span>
+                                            <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                        </div>
+                                        <p class="text-xs text-gray-900">（发型参考图）（帽子）（素体头部）将图2的帽子完美穿到图1的角色上，要保证与图1角色比例百分之百一致，不能改变比例，不能改变图1角色造型；皮肤效果保持与参考图一致，使用Blender/Cycles卡通三维角色渲染风格，纯白背景，超清细节。</p>
+                                    </div>
+                                    <div class="prompt-card rounded-lg p-3">
+                                        <div class="flex items-center justify-between mb-2">
+                                            <span class="text-xs font-medium text-gray-900">多参考服装搭配</span>
+                                            <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                        </div>
+                                        <p class="text-xs text-gray-900">（素体）（帽子发型头部）（上衣）（裤子）（鞋子）将图2、图3、图4、图5完美搭配到图1角色上，不能改变图1角色造型；严格按照图1剪影比例设计，不能改变外轮廓。头部参考图2，裤子参考图3，鞋子参考图4，服装参考图5，重新生成效果图。</p>
+                                    </div>
+                                    <div class="prompt-card rounded-lg p-3">
+                                        <div class="flex items-center justify-between mb-2">
+                                            <span class="text-xs font-medium text-gray-900">素体/角色换动作</span>
+                                            <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                        </div>
+                                        <p class="text-xs text-gray-900">（素体动作）（变装角色）将图1的动作迁移到图2的角色上，手部造型要保证与图2一致，帽子随着头部进行转动；保持原始角色比例，维持角色身份一致，不要重新设计角色，身体比例固定，禁止身体变形，禁止结构变化，角色尺寸保持一致。</p>
+                                    </div>
+                                    <div class="prompt-card rounded-lg p-3">
+                                        <div class="flex items-center justify-between mb-2">
+                                            <span class="text-xs font-medium text-gray-900">小场景草图修复</span>
+                                            <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                        </div>
+                                        <p class="text-xs text-gray-900">（场景草图）（角色1）（角色2）（角色3）（角色4）修复图1草稿为清晰线稿矢量插画；按图1大致结构细化并添加内容，角色替换到相应位置，要求位置、比例与结构合理，轮廓尽量维持与图1一致，纯白色背景。</p>
+                                    </div>
+                                    <div class="prompt-card rounded-lg p-3">
+                                        <div class="flex items-center justify-between mb-2">
+                                            <span class="text-xs font-medium text-gray-900">场景线稿转3D</span>
+                                            <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                        </div>
+                                        <p class="text-xs text-gray-900">（场景线稿）（角色1）（角色2）（角色3）（角色4）图1转三维CG风格作品，将角色参考图替换到图1相应位置；三维风格参考Blender渲染风格、Cycles渲染引擎、卡通三维角色设计、CG级皮肤材质、PBR材质细节、电影级布光、柔和主光与轮廓光、高质量渲染、超清细节。</p>
+                                    </div>
+                                    <div class="prompt-card rounded-lg p-3">
+                                        <div class="flex items-center justify-between mb-2">
+                                            <span class="text-xs font-medium text-gray-900">场景转插画</span>
+                                            <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                        </div>
+                                        <p class="text-xs text-gray-900">（场景3D效果图）（插画垫图）图1生成矢量插画效果，保留与图1一致的构图效果；参考图2的设计风格语言，不要生成任何文字信息、logo等。纯白色背景。可按需求补充商品细节、金额信息或替换道具。</p>
+                                    </div>
+                                    <div class="prompt-card rounded-lg p-3">
+                                        <div class="flex items-center justify-between mb-2">
+                                            <span class="text-xs font-medium text-gray-900">正视图/素体提取</span>
+                                            <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                        </div>
+                                        <p class="text-xs text-gray-900">将图中的角色全部转换成正视图，平铺在一张画面上，互不遮挡，A-pose，干净的矢量线条，纯白色背景。提取素体时：去掉角色所有服装，保留白色T恤、短裤；可继续去掉发型，用于后续换装和动作迁移。</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </section>
                 
                 <!-- 附录：图片索引 -->
