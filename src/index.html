@@ -2020,7 +2020,450 @@
                             </div>
                         </div>
                     </div>
-                </section>
+                
+
+                    <div class="level-4-card content-card bg-white rounded-xl border border-slate-200 mt-4 overflow-hidden">
+                        <button class="toggle-btn w-full flex items-center justify-between p-4 text-left" data-target="collapse-lib-10">
+                            <div class="flex items-center gap-3">
+                                <span class="prompt-tag px-2 py-0.5 rounded text-xs font-medium">完整版补充</span>
+                                <h4 class="font-semibold text-slate-800">从参考HTML补齐的完整提示词（57条）</h4>
+                            </div>
+                            <svg class="toggle-icon w-5 h-5 text-slate-400 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                            </svg>
+                        </button>
+                        <div id="collapse-lib-10" class="collapse-content">
+                            <div class="px-4 pb-4 pt-0">
+                                <p class="text-xs text-slate-500 mb-4">这些内容来自你提供的“动画阶段更新版”参考HTML，已按清爽版样式整理，可搜索、可复制。</p>
+                                <div class="mb-5">
+                                    <h5 class="font-semibold text-slate-700 text-sm mb-3">基础反推与通用</h5>
+                                    <div class="space-y-3">
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">01. 帮我分析这张图的创意，构图、风格、配色、光影、材</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">帮我分析这张图的创意，构图、风格、配色、光影、材质、镜头，之后帮我生成一段有结构性的提示词，适用于生成图片类的模型。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">02. 分析这张参考图的创意，从构图、风格、配色、镜头来</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">分析这张参考图的创意，从构图、风格、配色、镜头来分析，之后帮我生成一段有结构性的中文提示词，包含负面提示词，用做生图类模型。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">03. 请分析我提供的参考图，并将视觉内容拆解为可用于A</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">请分析我提供的参考图，并将视觉内容拆解为可用于AI生成的提示词结构。 要求严格按照以下视觉维度进行分析，每个维度都需要给出： 1）客观视觉特征描述 2）对应的专业提示词关键词 3）必要时补充技术表达方式 请不要简单描述图片，而是提取可用于生成的视觉语言。 分析维度如下： 【1. 风格 Style】 分析整体视觉风格来源，包括： - 是否为2D / 3D / 插画 / 渲染风格 - 是否存在文化风格影响（如日式、美式、游戏风格等） - 是否带有设计或平面化表达 输出： - 风格描述 - 可用提示词关键词 【2. 颜色感受 Color Mood】 分析颜色结构，而不是单个颜色： 包括： - 主色关系 - 对比色结构 - 饱和度控制 - 整体色彩情绪（冷 / 暖 / 克制 / 鲜艳） 输出： - 色彩关系总结 - 可用提示词关键词 【3. 造型感受 Shape Language】 重点分析角色或主体的体量结构： 包括： - 比例关系（夸张 / 写实） - 形状语言（圆形 / 方形 / 厚重 / 锐利） - 体量感（轻 / 重 / 厚 / 扁） 输出： - 形体结构总结 - 可用提示词关键词 【4. 灯光感受 Lighting】 分析光线结构： 包括： - 光源方向 - 光线硬度（硬光 / 柔光） - 阴影对比强度 - 是否存在轮廓光 / 环境光 输出： - 灯光结构总结 - 可用提示词关键词 【5. 渲染感受 Rendering】 分析画面的处理方式： 包括： - 是否写实或插画化 - 是否有线稿、笔触或颗粒 - 是否带有半色调或特殊纹理 输出： - 渲染方式总结 - 可用提示词关键词 【6. 材质感受 Material】 逐个分析可见材质： 例如： - 皮肤 - 布料 - 金属 - 塑料 - 石材 输出： - 材质类型总结 - 可用提示词关键词 【7. 氛围感受 Mood】 分析整体视觉气场： 包括： - 情绪类型（自信 / 紧张 / 压迫 / 轻松） - 是否偏商业海报 / 叙事场景 / 角色展示 输出： - 氛围总结 - 可用提示词关键词 【8. 构图 Composition】 重点分析布局方式： 包括： - 主体位置 - 留白结构 - 画面平衡方式 - 是否具有平面设计感 输出： - 构图结构总结 - 可用提示词关键词 最后，请输出： 【完整可复用提示词版本】 将以上所有维度整合成一个完整的AI生成提示词段落，逻辑清晰，可直接用于图像生成。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">04. （IP线稿）（风格图） （图1）按照（图2）的设</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（IP线稿）（风格图） （图1）按照（图2）的设计语言进行上色， 最终形成矢量图效果，清晰的细线条。清晰的色块。不改变 （图1）线稿的内容，不能重新设计，要与（图1）设计保持一致。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">05. （IP线稿）（风格图） （图1）按照（图2）的设</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（IP线稿）（风格图） （图1）按照（图2）的设计语言进行上色，颜色感受参考（图2）最终形成矢量图效果，清晰的细线条。清晰的色块。不改变（图1）线稿的内容，不能重新设计，要与（图1）设计保持一致。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">06. 把XXX，迁移到XXX。（替换） Al最大问题是</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">把XXX，迁移到XXX。（替换） Al最大问题是：如果不用迁移，每次都重新理解。（每次的效果都不相同） 而迁移是在告诉AI：不要重新设计，只需要变化。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">07. Blender 渲染风格，Cycles 渲染引擎</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">Blender 渲染风格，Cycles 渲染引擎，卡通三维角色设计（stylized 3D character），CG 级皮肤材质（subsurface scattering 皮肤质感），细腻真实的皮肤纹理，丰富细节的 PBR 材质表现，高质量材质细节，纯白背景（studio white background），电影级布光（cinematic lighting），柔和主光 + 轮廓光，高光自然，阴影干净柔和，高质量渲染，超清细节。帮我改成类似这段提示词的感受。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">08. 控制做作品整体风格不跑偏 如何分析制作通用提示词</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">控制做作品整体风格不跑偏 如何分析制作通用提示词（就是和AI聊天，不过要带上自己的想法） 可以不用提示词架构的方式，因为风格属于提示词架构的一部分</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="mb-5">
+                                    <h5 class="font-semibold text-slate-700 text-sm mb-3">角色迁移与结构</h5>
+                                    <div class="space-y-3">
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">09. （插画角色）（风格参考图） Blender 大师</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（插画角色）（风格参考图） Blender 大师级渲染风格，Cycles 渲染引擎，stylized 3D character design，卡通潮玩角色设计，圆润可爱的软胶公仔造型，soft vinyl toy texture，matte plastic material，smooth rubber surface，clay-like render，柔和次表面散射质感，干净细腻的材质表现，PBR 材质细节，高质量 shader，smooth topology，rounded bevels，clean geometry，纯白摄影棚背景 studio white background，电影级布光 cinematic lighting，大面积柔和主光，柔和补光，细腻轮廓光，ambient occlusion，cinematic global illumination，高光自然柔和，阴影干净浅淡，subtle contact shadow，商业级玩具产品摄影质感，高质量 3D 渲染，ultra polished 3D model，high-end collectible toy render，Octane-like clean render quality，超清细节，明亮、干净、温暖、精致、可爱。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">10. （插画角色）（五官） （图1）转换成3D渲染效果</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（插画角色）（五官） （图1）转换成3D渲染效果， 参考（图2）五官： Blender 大师级渲染风格，Cycles 渲染引擎，stylized 3D character design，卡通潮玩角色设计，圆润可爱的软胶公仔造型，soft vinyl toy texture，matte plastic material，smooth rubber surface，clay-like render，柔和次表面散射质感，干净细腻的材质表现，PBR 材质细节，高质量 shader，smooth topology，rounded bevels，clean geometry，纯白摄影棚背景 studio white background，电影级布光 cinematic lighting，大面积柔和主光，柔和补光，细腻轮廓光，ambient occlusion，cinematic global illumination，高光自然柔和，阴影干净浅淡，subtle contact shadow，商业级玩具产品摄影质感，高质量 3D 渲染，ultra polished 3D model，high-end collectible toy render，Octane-like clean render quality，超清细节，明亮、干净、温暖、精致、可爱。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">11. （3D角色）（服饰、发型参考图） 把（图2）的服</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（3D角色）（服饰、发型参考图） 把（图2）的服装发型重新设计到（图1）的角色上，不要重新设计（图1）比例和造型结构。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">12. （3D素体）（参考图） 将图二的穿搭，包括：发型</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（3D素体）（参考图） 将图二的穿搭，包括：发型、帽子、服装，手提包，鞋子，迁移到图一角色上。 （image2/banana pro）</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">13. （3D角色）（参考图） 把（图1）的角色迁移到（</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（3D角色）（参考图） 把（图1）的角色迁移到（图2）角色的位置，并且来模仿（图2）的动作，头部向右歪头，身子藏在屏障后面只露出一半，不改变角色五官要（图1）保持一致。背景颜色的黄，换成淡粉色。不要出现逻辑性错误</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">14. （场景参考图） 描述这张画面提示词分析画面景别、</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（场景参考图） 描述这张画面提示词分析画面景别、构图、镜头角度、人物姿势、光影，用专业电影导演的方式分析画面，之后帮我生成一段有结构性的提示词。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">15. 把场景描述也变成皮克斯电影感的，3D模型场景，但</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">把场景描述也变成皮克斯电影感的，3D模型场景，但是一定要是皮克斯动画电影感受的画面，其次是帮我把提示词改成结构性的提示词。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">16. 把上面这段场景提示词替换掉换成我现在的参考圈的场</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">把上面这段场景提示词替换掉换成我现在的参考圈的场景，并且把角色动作也换掉换成现在的参考图的动作，只描述两个角色就可以。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">17. 把角色的场景换成学校的舞台两个人一个坐在椅子上看</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">把角色的场景换成学校的舞台两个人一个坐在椅子上看向站着的另一个伙伴，红色舞台，红色幕布场景四周暗角，电影感布光，角色皮肤sss材质，增加微弱逆光，空气中带有粉尘，主光来自画面右侧偏后的强方向光，特点方向明确，从右侧后方射进来，光质偏硬，有明显的光束，不是均匀照亮人物，而是只切到脸，手，舞台。人物脸部被狭窄的侧向硬光局部照亮，眼窝和下半张脸保留深阴影极弱的环境补光，暗部大面积保留黑位，不做均匀照亮 右后方的逆光在人物肩膀，耳朵和背景雕像边缘形成细窄轮廓光，使主体从黑暗中分离出来空气中有细微灰尘和薄雾，使右侧光束束可见，形成明显的体积光和空间纵深</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="mb-5">
+                                    <h5 class="font-semibold text-slate-700 text-sm mb-3">角色实操完整提示词</h5>
+                                    <div class="space-y-3">
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">18. （线稿）（色稿） 请你根据以下提示词，还原图片1</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（线稿）（色稿） 请你根据以下提示词，还原图片1线稿，并且根据图片2物体固有色进行:上色，最后生成图片:将这幅插画重新打造为高端专业级3D渲染作品 保留原始构图与核心概念立意，不做简化、不额外解释、不将场景常规化。最终画面需呈现为高品质超现实3D艺术作品，达到专业CGI工作室的制作水准。 1、3D风格与画质： 超精细3D渲染 基于物理的渲染(PBR) 干净、写实的几何造型 关键部位配备高多边形细节 杜绝低模或风格化简化处理 人物形体错误修复要求 自动检测并修复人物形体的明显错误(如六指、肢体数量异常、比 列畸变等) 确保人物解剖结构、肢体数量及比例符合现实生理逻辑，无任何视 觉bug 修复过程中保持人物整体风格与场景的融合度，不破坏原始创作 意图 2、灯光： 电影级高品质3D布光 可控对比度，塑造层次化高光与阴影 柔和定向光，勾勒物体体积与形态 细腻的轮廓光/边缘光，强化物体分离度 写实全局光照与光线反弹效果 杜绝平涂式或均匀化布光 3、材质与纹理 具备质感与层次变化的写实表面材质 带有粗糙度、光泽度及微观细节的精细纹理 真实自然的半透明、反射与折射效果 材质需遵循物理规律对光线产生真实反应 杜绝平涂着色器或塑料质感表面 4、超现实元素 抽象或违背现实逻辑的元素保留超现实感 恳浮元素保持悬浮状态，无任何可见支撑 超现实造型需具备实体感与体积感 不刻意合理化或解释超现实设定 景深与渲染品质 强烈的空间纵深感与层次叠加 适当时采用柔和写实的景深效果 过渡自然的干净阴影 高动态范围光照 清晰且富有质感的最终渲染 去除插画特征 无平涂色彩 无矢量轮廓线 无手绘或图形化纹理 最终画面需呈现为高品质超现实3D渲染效果，专业、精细、精致如同为高端数字艺术或设计项目量身打造。 干净的白色背景。 （可更换风格通用提示词）</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">19. （线稿）（色稿） 请你根据以下提示词，还原图片1</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（线稿）（色稿） 请你根据以下提示词，还原图片1线稿，并且根据图片2物体固有色进行:上色，最后生成图片: Blender 大师级渲染风格，Cycles 渲染引擎，stylized 3D character design，卡通潮玩角色设计，圆润可爱的软胶公仔造型，soft vinyl toy texture，matte plastic material，smooth rubber surface，clay-like render，柔和次表面散射质感，干净细腻的材质表现，PBR 材质细节，高质量 shader，smooth topology，rounded bevels，clean geometry，纯白摄影棚背景 studio white background，电影级布光 cinematic lighting，大面积柔和主光，柔和补光，细腻轮廓光，ambient occlusion，cinematic global illumination，高光自然柔和，阴影干净浅淡，subtle contact shadow，商业级玩具产品摄影质感，高质量 3D 渲染，ultra polished 3D model，high-end collectible toy render，Octane-like clean render quality，超清细节，明亮、干净、温暖、精致、可爱。 （可更换风格通用提示词）</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">20. （线稿）（色稿） 请你根据以下提示词，还原图片1</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（线稿）（色稿） 请你根据以下提示词，还原图片1线稿，并且根据图片2物体固有色进行:上色，最后生成图片:把参考转化为blender渲染的3D效果，高品质材质纹理（皮肤材质SSS，增加细微颗粒感受，非常细微），但材质表面要处理得非常细腻、柔和。Supercell 风格的3D游戏美术渲染。纯白色背景。保证与参考图造型一致。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">21. （色稿） 请你根据以下提示词，按照图一角色固有色</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（色稿） 请你根据以下提示词，按照图一角色固有色进行上色，最后生成图片:把参考转化为blender渲染的3D效果，高品质材质纹理（皮肤材质SSS，增加细微颗粒感受，非常细微），但材质表面要处理得非常细腻、柔和。Supercell 风格的3D游戏美术渲染。纯白色背景。保证与参考图造型一致。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">22. （色稿）（3D效果图） 图1按照图2的三维角色效</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（色稿）（3D效果图） 图1按照图2的三维角色效果生成相应风格，严格保持图1角色造型与比例不变，不改变角色结构与特征。 Blender 渲染风格，Cycles 渲染引擎，卡通三维角色设计（stylized 3D character），CG级皮肤材质（subsurface scattering 皮肤质感），细腻真实的皮肤纹理，丰富细节的PBR材质表现，高质量材质细节，纯白背景（studio white background），电影级布光（cinematic lighting），柔和主光 + 轮廓光，高光自然，阴影干净柔和，高质量渲染，超清细节。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">23. （3D角色）（平面四视图） 根据图1的角色生成4</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（3D角色）（平面四视图） 根据图1的角色生成4视图，分别是正面、侧面45°、正侧面、背面，要求与图2轮廓剪影一致，特别是正侧面，头不能扁，参考图2的角度。纯白色背景。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">24. （素体头部）（发型插画图） 把图2效果图中的发型</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（素体头部）（发型插画图） 把图2效果图中的发型迁移到图1角色上，发型表面光滑，模型结构舒服且合理，保持和图1角色风格一致，构图不变。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">25. （素体头部）（发型参考图） 把图2的发型迁移到图</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（素体头部）（发型参考图） 把图2的发型迁移到图1的角色上构图不变，不要生成嘴巴，要保证与图1角色风格一致。 纯白色背景。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">26. （发型参考图）（帽子）（素体头部） 将图2的帽子</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（发型参考图）（帽子）（素体头部） 将图2的帽子完美穿到图1的角色上，要保证与图1角色比例百分之百一致不能改变比例，不能改变图1角色的造型（皮肤效果要保持与图三一致）：Blender 渲染风格，Cycles 渲染引擎，卡通三维角色设计（stylized 3D character），CG级皮肤材质（subsurface scattering 皮肤质感），细腻真实的皮肤纹理，丰富细节的PBR材质表现，高质量材质细节，纯白背景（studio white background），电影级布光（cinematic lighting），柔和主光 + 轮廓光，高光自然，阴影干净柔和，高质量渲染，超清细节。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">27. （线稿）（参考图）（素体头部插画） 修复（图1）</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（线稿）（参考图）（素体头部插画） 修复（图1）的草图，将（图2）帽子的颜色， 角色（图3）的颜色优化到（图1）的草图上。要保证与（图1）构图和造型一致，不能改变结构。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">28. （头像插画）（素体头部） 将（图1）三维化，参考</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（头像插画）（素体头部） 将（图1）三维化，参考（图2）的风格，不更改变（图1）结构和造型比例关系：Blender 渲染风格(皮肤效果要与参考图1一致)，Cycles 渲染引擎，卡通三维角色设计（stylized 3D character），皮肤质感完全按照（图2）的效果参考，SSS皮肤材质，丰富细节的PBR材质表现，高质量材质细节，纯白背景（studio white background），电影级布光（cinematic lighting），柔和主光 + 轮廓光，高光自然，阴影干净柔和，高质量渲染，不要破损纹理，干净的材质。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">29. （线稿）（色稿） 图1按照图2的三维角色效果生成</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（线稿）（色稿） 图1按照图2的三维角色效果生成相应风格，严格保持图1角色造型与比例不变，不改变角色结构与特征。 Blender 渲染风格，Cycles 渲染引擎，卡通三维角色设计（stylized 3D character），CG级皮肤材质（subsurface scattering 皮肤质感），细腻真实的皮肤纹理，丰富细节的PBR材质表现，高质量材质细节，纯白背景（studio white background），电影级布光（cinematic lighting），柔和主光 + 轮廓光，高光自然，阴影干净柔和，高质量渲染，超清细节。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">30. （角色色稿）（素体） 图1按照图2的三维角色效果</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（角色色稿）（素体） 图1按照图2的三维角色效果生成相应风格，严格保持图1角色造型与比例不变，不改变角色结构与特征。 Blender 渲染风格，Cycles 渲染引擎，卡通三维角色设计（stylized 3D character），CG级皮肤材质（subsurface scattering 皮肤质感），细腻真实的皮肤纹理，丰富细节的PBR材质表现，高质量材质细节，纯白背景（studio white background），电影级布光（cinematic lighting），柔和主光 + 轮廓光，高光自然，阴影干净柔和，高质量渲染，超清细节。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">31. （素体）（服装） 将图2的穿搭完美穿到图1的角色</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（素体）（服装） 将图2的穿搭完美穿到图1的角色上，要保证与图1角色比例百分之百一致不能改变比例，不能改变图1角色的造型。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">32. （发型头部）（服装参考图） 把图2的帽子迁移到图</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（发型头部）（服装参考图） 把图2的帽子迁移到图1的角色上构图不变，不要生成嘴巴，要保证与图1角色风格一致。 纯白色背景。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">33. （素体）（服装参考图）（发型头部） 将图2的穿搭</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（素体）（服装参考图）（发型头部） 将图2的穿搭完美穿到图1的角色上，要保证与图1角色比例百分之百一致不能改变比例，不能改变图1角色的造型，发型参考图3，Blender 渲染风格(皮肤效果要与参考图1一致)，Cycles 渲染引擎，卡通三维角色设计（stylized 3D character），CG级皮肤材质（subsurface scattering 皮肤质感），细腻真实的皮肤纹理，丰富细节的PBR材质表现，高质量材质细节，纯白背景（studio white background），电影级布光（cinematic lighting），柔和主光 + 轮廓光，高光自然，阴影干净柔和，高质量渲染，超清细节。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">34. （素体）（帽子+服装）（裤子）（发型头部）（鞋子</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（素体）（帽子+服装）（裤子）（发型头部）（鞋子） 将图2的穿搭完美穿到图1的角色上，要保证与图1角色比例百分之百一致不能改变比例，不能改变图1角色的造型，发型参考图3，裤子参考（图4），鞋子参考（图5）。Blender 渲染风格，Cycles 渲染引擎，卡通三维角色设计（stylized 3D character），CG级皮肤材质（subsurface scattering 皮肤质感），细腻真实的皮肤纹理，丰富细节的PBR材质表现，高质量材质细节，纯白背景（studio white background），电影级布光（cinematic lighting），柔和主光 + 轮廓光，高光自然，阴影干净柔和，高质量渲染，超清细节。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">35. （素体）（帽子发型头部）（上衣）（裤子）（鞋子）</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（素体）（帽子发型头部）（上衣）（裤子）（鞋子） 将（图2）（图3）（图4）（图5）完美的搭配到（图1）的角色上，不能改变（图1）角色的造型（严格按照（图1）的剪影比例进行设计，不能改变（图1） 的外轮廓），头部参考 （图2），裤子参考（图4），鞋子参考（图5），服装参考（图3）重新生成效果图：Blender 渲染风格，Cycles 渲染引擎，卡通三维角色设计（stylized 3D character），CG级皮肤材质（subsurface scattering 皮肤质感），细腻真实的皮肤纹理，丰富细节的PBR材质表现，高质量材质细节，纯白背景（studio white background），电影级布光（cinematic lighting），柔和主光 + 轮廓光，高光自然，阴影干净柔和，高质量渲染，超清细节。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">36. （角色） 跳舞动作：基于参考姿态应用新动作， 保</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（角色） 跳舞动作：基于参考姿态应用新动作， 保持原始角色比例， 维持角色身份一致， 不要重新设计角色， 身体比例固定， 禁止身体变形， 禁止结构变化， 角色尺寸保持一致。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">37. （素体） 做低头看表动作，保持原始角色比例， 维</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（素体） 做低头看表动作，保持原始角色比例， 维持角色身份一致， 不要重新设计角色， 身体比例固定， 禁止身体变形， 禁止结构变化， 角色尺寸保持一致</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">38. （素体动作）（变装角色） 将图1的动作迁移到图2</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（素体动作）（变装角色） 将图1的动作迁移到图2的角色上，手部造型要保证与图二一致，帽子随着头部进行转动，保持原始角色比例，维持角色身份一致， 不要重新设计角色， 身体比例固定， 禁止身体变形， 禁止结构变化， 角色尺寸保持一致。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">39. （插画角色）（素体） 图1按照图2的三维角色效果</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（插画角色）（素体） 图1按照图2的三维角色效果生成相应风格，严格保持图1角色造型与比例不变，不改变角色结构与特征。 Blender 渲染风格，Cycles 渲染引擎，卡通三维角色设计（stylized 3D character），CG级皮肤材质（subsurface scattering 皮肤质感），细腻真实的皮肤纹理，丰富细节的PBR材质表现，高质量材质细节，纯白背景（studio white background），电影级布光（cinematic lighting），柔和主光 + 轮廓光，高光自然，阴影干净柔和，高质量渲染，超清细节。</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="mb-5">
+                                    <h5 class="font-semibold text-slate-700 text-sm mb-3">场景/KV/素体补充</h5>
+                                    <div class="space-y-3">
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">40. （场景草图）（角色1）（角色2）（角色3）（角色</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（场景草图）（角色1）（角色2）（角色3）（角色4） 修复（图1）的草稿（清晰线稿矢量插画），内容是超市结账，纯白色背景，从左侧人物开始第一个是收银员 （图2）第二个是结账的顾客（图3）第三个是等待结账的顾客（图4）第四个是等待结账的顾客（图5），保留画面的这种（图1）大致结构，只是细化和添加内容，轮廓尽量维持与图1一致不要地板，纯白色背景。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">41. （场景线稿）（角色1）（角色2）（角色3）（角色</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（场景线稿）（角色1）（角色2）（角色3）（角色4） 图1转三维CG风格作品（（图2）（图3）（图4）（图5）是角色，替换到（图1）相应的位置）三维风格参考 ，Blender 渲染风格，Cycles 渲染引擎，卡通三维角色设计（stylized 3D character），CG级皮肤材质（subsurface scattering 皮肤质感），细腻真实的皮肤纹理，丰富细节的PBR材质表现，高质量材质细节，电影级布光（cinematic lighting），柔和主光 + 轮廓光，高光自然，阴影干净柔和，高质量渲染，超清细节。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">42. （场景3D效果图）（插画垫图） 图一生成矢量插画</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（场景3D效果图）（插画垫图） 图一生成矢量插画效果（保留与图一一致构图效果），生成商品包装，参考（图2）设计风格语言不要生成任何文字信息，logo等。纯白色背景。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">43. （场景3D效果图）（插画垫图） 图一生成矢量插画</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（场景3D效果图）（插画垫图） 图一生成矢量插画效果（保留与图一一致构图效果），要结账的商品增加细节，增加收款机金额信息。参考（图2）设计风格语言不要生成任何文字信息，logo等。纯白色背景。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">44. （场景插画）（角色1）（角色2）（角色3）（角色</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（场景插画）（角色1）（角色2）（角色3）（角色4） （图2）（图3）（图4）（图5）角色的替换到（图1）相应的位置根据（图1）要保证与（图2）（图3）（图4）（图5）角色一致（完全保留角色参考图材质细节），整个场景重新生成3D效果图：Blender 渲染风格，Cycles 渲染引擎，卡通三维角色设计（stylized 3D character），CG级皮肤材质（subsurface scattering 皮肤质感），细腻真实的皮肤纹理，丰富细节的PBR材质表现，高质量材质细节，纯白背景（studio white background），电影级布光（cinematic lighting），柔和主光 + 轮廓光，高光自然，阴影干净柔和，高质量渲染，超清细节。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">45. （场景3D效果图）（插画垫图） 图一生成适量插画</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（场景3D效果图）（插画垫图） 图一生成适量插画效果（保留与图一一致构图效果），参考（图2）设计风格语言不要生成任何文字信息，logo等。纯白色背景。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">46. （素体）（服装）（发型头部） 将图2的穿搭完美穿</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（素体）（服装）（发型头部） 将图2的穿搭完美穿到图1的角色上，要保证与图1角色比例百分之百一致不能改变比例，不能改变图1角色的造型，发型参考图3，Blender 渲染风格(皮肤效果要与参考图1一致)，Cycles 渲染引擎，卡通三维角色设计（stylized 3D character），CG级皮肤材质（subsurface scattering 皮肤质感），细腻真实的皮肤纹理，丰富细节的PBR材质表现，高质量材质细节，纯白背景（studio white background），电影级布光（cinematic lighting），柔和主光 + 轮廓光，高光自然，阴影干净柔和，高质量渲染，超清细节。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">47. （草图）（角色1）（角色2） 修复图1的草稿（清</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（草图）（角色1）（角色2） 修复图1的草稿（清晰线稿矢量插画），两个角色踢足球，纯白色背景，这俩角色（图2）（图3）替换到（图1）相应位置，要求替换位置并符合（图2）（图3）比例与结构，保留画面的这种（图1）大致结构，只是细化和添加内容，轮廓尽量维持与图1一致，纯白色背景。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">48. （场景线稿）（角色1）（角色2） 图1转三维CG</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（场景线稿）（角色1）（角色2） 图1转三维CG风格作品（（图2）（图3）是角色，替换到（图1）相应的位置）三维风格参考 ，Blender 渲染风格，Cycles 渲染引擎，卡通三维角色设计（stylized 3D character），CG级皮肤材质（subsurface scattering 皮肤质感），细腻真实的皮肤纹理，丰富细节的PBR材质表现，高质量材质细节，电影级布光（cinematic lighting），柔和主光 + 轮廓光，高光自然，阴影干净柔和，高质量渲染，超清细节。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">49. （场景3D效果图）（插画垫图） 图一生成适量插画</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（场景3D效果图）（插画垫图） 图一生成适量插画效果（保留与图一一致构图效果），两个角色踢足球。参考（图2）设计风格语言不要生成任何文字信息，logo等。纯白色背景。 足球换成普通的卡通足球，符合这组角色风格。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">50. （场景插画）（角色1）（角色2） 图1转三维CG</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（场景插画）（角色1）（角色2） 图1转三维CG风格作品（（图2）（图3）是角色，替换到（图1）相应的位置，材质效果要与 一致）三维风格参考 ，Blender 渲染风格，Cycles 渲染引擎，卡通三维角色设计（stylized 3D character），CG级皮肤材质（subsurface scattering 皮肤质感），细腻真实的皮肤纹理，丰富细节的PBR材质表现，高质量材质细节，电影级布光（cinematic lighting），柔和主光 + 轮廓光，高光自然，阴影干净柔和，高质量渲染，超清细节。不要出现二维卡通感。 足球换成普通的卡通足球，符合这组角色风格。纯白色背景。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">51. （草图）（角色1）（角色2）（角色3）（整体风格</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（草图）（角色1）（角色2）（角色3）（整体风格图） 修复图1的草稿（清晰线稿矢量插画）（图2）（图3）（图4）是角色，替换到（图1）相应的位置，材质效果要与（图2）（图3）（图4）一致）保留画面的这种 大致结构，只是细化和添加内容，轮廓尽量维持与图1一致。颜色、环境感受参考（图5）</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">52. （场景3D效果图）（插画垫图） 图一生成适量插画</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（场景3D效果图）（插画垫图） 图一生成适量插画效果（保留与图一一致构图效果），两个角色踢足球。参考（图2）设计风格语言不要生成任何文字信息，logo等。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">53. （场景插画）（角色1）（角色2）（角色3） 图1</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（场景插画）（角色1）（角色2）（角色3） 图1转三维CG风格作品（（图2）（图3）（图4）是角色，替换到（图1）相应的位置，材质效果要与（图2）（图3）（图4）一致）三维风格参考 ，Blender 渲染风格，Cycles 渲染引擎，卡通三维角色设计（stylized 3D character），CG级皮肤材质（subsurface scattering 皮肤质感），细腻真实的皮肤纹理，丰富细节的PBR材质表现，高质量材质细节，电影级布光（cinematic lighting），柔和主光 + 轮廓光，高光自然，阴影干净柔和，高质量渲染，超清细节。 不要出现二维卡通感。</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">54. （角色参考图） 将图中的角色全部转换成正视图，平</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">（角色参考图） 将图中的角色全部转换成正视图，平铺在一张画面上，互不遮挡，Apose。干净的矢量线条，纯白色背景。 （image2）</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">55. 帮我把线稿进行上色，参考我整理的参考图。角色信息</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">帮我把线稿进行上色，参考我整理的参考图。角色信息在右侧。把线稿平铺在画面上，不要其他信息，只要上色后的结果。干净的白色背景。 （image2）</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="mb-5">
+                                    <h5 class="font-semibold text-slate-700 text-sm mb-3">动画分镜完整提示词</h5>
+                                    <div class="space-y-3">
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">56. 角色设定：你是一名专业影视导演&amp;编剧+分镜师 任</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">角色设定：你是一名专业影视导演&amp;编剧+分镜师 任务目标：请严格依据我提供的角色场景图进行构思和创作：保持人物外观、服装、年龄气质、场景氛围一致，角色不需要表情，不要凭空新增关键人物，构思一支画面具有张力、角色有姿态变化、节奏感强的15秒游戏角色出场分镜脚本，并给出能让AI生图产品生成一张包含9个关键帧的“3x3网格分镜故事板”图片的中文提示词，每个分镜的提示词都要给，包含景别、主体、动态、环境等内容，在构思画面的同时要思考清楚画面的转场与镜头切换，确保合理；提示词格式为“分镜1：景别，XXXX”；角色形象的描述用【图1】代替，在构思画面的同时要思考清楚画面的转场与镜头切换，确保合理；对话内容要包含分镜表格和故事梗概(不要太长)，场景图作为分镜板最后一张图且角色姿态要有变化</p>
+                                        </div>
+                                        <div class="prompt-card rounded-lg p-3">
+                                            <div class="flex items-center justify-between gap-3 mb-2">
+                                                <span class="text-xs font-medium text-gray-900">57. 角色设定：你是一名专业影视导演&amp;编剧+分镜师 任</span>
+                                                <button class="copy-btn px-2 py-1 bg-gray-800 hover:bg-gray-900 text-white text-xs rounded transition-colors" onclick="copyPrompt(this)">复制</button>
+                                            </div>
+                                            <p class="text-xs text-gray-900 leading-relaxed">角色设定：你是一名专业影视导演&amp;编剧+分镜师 任务目标：请严格依据我提供的角色场景图和故事梗概进行构思和创作：保持人物外观、服装、年龄气质、场景氛围一致，角色不需要表情，不要凭空新增关键人物，构思一支画面具有张力、角色有姿态变化、节奏感强的15秒游戏角色出场分镜脚本，并给出能让AI生图产品生成一张包含9个关键帧的“3x3网格分镜故事板”图片的中文提示词，每个分镜的提示词都要给，包含景别、主体、动态、环境等内容，在构思画面的同时要思考清楚画面的转场与镜头切换，确保合理；提示词格式为“分镜1：景别，XXXX”；角色形象的描述用【图1】代替，在构思画面的同时要思考清楚画面的转场与镜头切换，确保合理；对话内容要包含分镜表格和故事梗概(不要太长)，场景图作为分镜板最后一张图且角色姿态要有变化 故事梗概：...</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+</section>
                 
                 <!-- 附录：图片索引 -->
                 <section id="image-index" class="mb-16">
